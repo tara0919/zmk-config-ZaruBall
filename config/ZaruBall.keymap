@@ -443,6 +443,14 @@
                 <&kp B &kp A &kp S &kp E &kp B &kp A &kp N1 &kp N1>;
         };
 
+        type_19920919: type_19920919 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp N1 &kp N9 &kp N9 &kp N2 &kp N0 &kp N9 &kp N1 &kp N9>;
+        };
+
         // 括弧ペア入力マクロ: () + カーソルを間に
 
         type_parens: type_parens {
@@ -610,6 +618,13 @@
         new_folder {
             bindings = <&kp LS(LC(N))>;
             key-positions = <34 35>; // S + D
+        };
+
+        combo_19920919 {
+            timeout-ms = <50>;
+            layers = <BASE>;
+            key-positions = <1 13>; // 1 + 9
+            bindings = <&type_19920919>;
         };
 
         combo_tara_dart2 {
