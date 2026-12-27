@@ -57,28 +57,28 @@
     stroke-size = <100>;
     enable-eager-mode;
 
-    // 左スワイプ → Win+1
-    win1 {
+    // 左スワイプ → Bluetooth 3
+    bt_profile_3 {
         pattern = <GESTURE_LEFT>;
-        bindings = <&kp LG(N1)>;
+        bindings = <&bt BT_SEL 2>;
     };
 
-    // 上スワイプ → Win+2
-    win2 {
+    // 上スワイプ → Win+Tab
+    task_view {
         pattern = <GESTURE_UP>;
-        bindings = <&kp LG(N2)>;
+        bindings = <&kp LG(TAB)>;
     };
 
-    // 下スワイプ → Win+3
-    win3 {
+    // 下スワイプ → Win+D
+    show_desktop {
         pattern = <GESTURE_DOWN>;
-        bindings = <&kp LG(N3)>;
+        bindings = <&kp LG(D)>;
     };
 
-    // 右スワイプ → Win+4
-    win4 {
+    // 右スワイプ → Bluetooth 4
+    bt_profile_4 {
         pattern = <GESTURE_RIGHT>;
-        bindings = <&kp LG(N4)>;
+        bindings = <&bt BT_SEL 3>;
     };
 };
 
