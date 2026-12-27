@@ -57,10 +57,10 @@
     stroke-size = <100>;
     enable-eager-mode;
 
-    // 左スワイプ → Bluetooth 3
-    bt_profile_3 {
+    // 左スワイプ → Adjust の 5 キーと同じ接続先
+    bt_profile_4 {
         pattern = <GESTURE_LEFT>;
-        bindings = <&bt BT_SEL 2>;
+        bindings = <&bt BT_SEL 4>;
     };
 
     // 上スワイプ → Win+Tab
@@ -75,8 +75,8 @@
         bindings = <&kp LG(D)>;
     };
 
-    // 右スワイプ → Bluetooth 4
-    bt_profile_4 {
+    // 右スワイプ → Adjust の 4 キーと同じ接続先
+    bt_profile_3 {
         pattern = <GESTURE_RIGHT>;
         bindings = <&bt BT_SEL 3>;
     };
